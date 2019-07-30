@@ -31,10 +31,14 @@ Every apis, except login api, require authentication. There're two methods to au
 ```
 {"id":"example","password":"passw0rd"}
 ```
-### Response
+#### Response
 |name|description|
 |----|-----------|
 |token|JWT token|
+#### Response example
+```
+{"success": true, "result": { "token": "abcd..." } }
+```
 ## Team
 ## Group Chat
 ## Invitations
