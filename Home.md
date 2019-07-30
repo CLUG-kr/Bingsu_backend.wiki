@@ -1,7 +1,9 @@
-Welcome to the Bingsu_backend wiki!
-This server provides api backend for Bingsu.
+This server application provides api backend for Bingsu.
 
-# API response format
+# API Format
+## Request
+Every api request must be json.
+## Response
 Every api responses follow below json format. (Note that there's no comment in real response :D )
 ```js
 {
@@ -11,3 +13,29 @@ Every api responses follow below json format. (Note that there's no comment in r
 ```
 
 (... In progress)
+## Authentication
+Every apis, except login api, require authentication. There're two methods to authenticate:
+1. Use `Authorization` Header. example: `Authorization: Bearer abcdefg....`
+1. Use `token` Cookie. example: `token=abcdefg...`
+
+# API
+## Authentication
+### POST `/auth/login`
+#### Request body
+|name|description|
+|----|-----------|
+|id|CAU poratl id|
+|password|CAU portal password|
+|setCookies|(optional) sets `token` cookie if true|
+#### Request example
+```
+{"id":"example","password":"passw0rd"}
+```
+### Response
+|name|description|
+|----|-----------|
+|token|JWT token|
+## Team
+## Group Chat
+## Invitations
+## Todo
