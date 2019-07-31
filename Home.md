@@ -12,14 +12,13 @@ Every api responses follow below json format. (Note that there's no comment in r
     "result": { /* Write something here... */ } // result is provided if success is true
 ```
 
-(... In progress)
 ## Authentication
 Every apis, except login api, require authentication. There're two methods to authenticate:
 1. Use `Authorization` Header. example: `Authorization: Bearer abcdefg....`
 1. Use `token` Cookie. example: `token=abcdefg...`
 
 # API
-API documentation is in progress...
+Sorry but API documentation is in progress...
 ## Authentication
 ### POST `/auth/login`
 #### Request body
